@@ -229,17 +229,14 @@ Passionate MERN Stack Developer focused on building scalable web applications an
 | NPTEL | Certificate 2 |
 
 ---
-# 📈 GitHub Analytics
+
+# 📊 Developer Stats
 
 <p align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=tanisha2601&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800"/>
-
-<img width="49%" src="https://streak-stats.demolab.com?user=tanisha2601&theme=tokyonight&hide_border=true"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tanisha2601&theme=tokyonight"/>
 </p>
 
-<p align="center">
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanisha2601&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
+
 
 
 
@@ -252,12 +249,6 @@ Passionate MERN Stack Developer focused on building scalable web applications an
 </p>
 
 ---
-
-# 🐍 Contribution Snake
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/tanisha2601/tanisha2601/output/github-contribution-grid-snake-dark.svg"/>
-</p>
 
 # 🎯 Current Focus
 
