@@ -229,24 +229,17 @@ Passionate MERN Stack Developer focused on building scalable web applications an
 | NPTEL | Certificate 2 |
 
 ---
-
 # 📈 GitHub Analytics
 
 <p align="center">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=tanisha2601&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=tanisha2601&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=tanisha2601&theme=tokyonight&hide_border=true"/>
-
+<img width="49%" src="https://streak-stats.demolab.com?user=tanisha2601&theme=tokyonight&hide_border=true"/>
 </p>
 
 <p align="center">
-
 <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanisha2601&layout=compact&theme=tokyonight&hide_border=true"/>
-
 </p>
-
----
 
 
 
@@ -262,15 +255,9 @@ Passionate MERN Stack Developer focused on building scalable web applications an
 
 # 🐍 Contribution Snake
 
-> Snake animation tab chalegi jab hum GitHub Actions setup karenge.
-
-```html
 <p align="center">
 <img src="https://raw.githubusercontent.com/tanisha2601/tanisha2601/output/github-contribution-grid-snake-dark.svg"/>
 </p>
-```
-
----
 
 # 🎯 Current Focus
 
