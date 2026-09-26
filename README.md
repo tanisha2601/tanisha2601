@@ -1,319 +1,188 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:6D28D9,50:7C3AED,100:4F46E5&text=Tanisha&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
+# Tanisha 👋
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=A855F7&center=true&vCenter=true&width=900&lines=Full+Stack+Developer;MERN+Stack+Developer;AI+Enthusiast;Building+Scalable+Applications;Problem+Solver+%7C+Tech+Explorer"/>
+### Full-Stack Developer · Software Engineering Student
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=22&duration=3000&pause=1200&color=2563EB&center=true&vCenter=true&width=700&lines=Building+Full-Stack+Applications;Backend+%26+API+Engineering;AI-Powered+Applications;Learning+DSA+%26+System+Design" />
 
 <p>
-<img src="https://img.shields.io/badge/B.Tech_CSE-J.C._Bose_University-6D28D9?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/CGPA-7.0-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Location-Faridabad,_India-4F46E5?style=for-the-badge"/>
+Building full-stack applications, backend systems, and AI-powered products.
 </p>
 
 <p>
-<a href="https://tanisha-ui-portfolio.netlify.app/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-8B5CF6?style=for-the-badge&logo=google-chrome&logoColor=white"/>
+<a href="https://tanisha-portfolio-sand.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge"/>
 </a>
-
 <a href="https://www.linkedin.com/in/tanisha1008/">
-<img src="https://img.shields.io/badge/LinkedIn-Tanisha-0A66C2?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
-
 <a href="mailto:tanisha20080810@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/tanisha2601">
-<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 </p>
-
-<p>
-<img src="https://komarev.com/ghpvc/?username=tanisha2601&label=Profile%20Views&color=8B5CF6&style=for-the-badge"/>
-<img src="https://img.shields.io/github/followers/tanisha2601?style=for-the-badge&color=7C3AED"/>
-</p>
-
-<img src="https://user-images.githubusercontent.com/74038190/216656979-ef584e23-480a-4d1c-8f0d-0bdf2c6dce35.gif" width="500"/>
 
 </div>
 
 ---
 
-# 💫 About Me
+## About
 
-```yaml
-Name: Tanisha
-Role: Full Stack Developer
-Location: Faridabad, India
-Education: B.Tech CSE (2023-2027)
-Current Position: Full Stack Developer Intern @ Nayoda
-```
+B.Tech CSE student focused on **full-stack development, backend engineering, and AI-powered applications**.
 
-Passionate MERN Stack Developer focused on building scalable web applications and AI-powered products.
+Currently building and working on projects that strengthen my understanding of **APIs, databases, software architecture, authentication, retrieval systems, and real-world product development**.
 
-- 🌱 Currently learning **Data Structures & Algorithms**
-- 🚀 Building production-ready MERN applications
-- 🤖 Exploring AI Agents, LangChain & Generative AI
-- 💡 Interested in Full Stack Engineering & AI Products
-- 🎯 Goal: Become a strong Software Engineer and Product Builder
+- 💻 Full-stack development
+- ⚙️ Backend & REST API development
+- 🗄️ Database design and integration
+- 🤖 AI-powered applications & retrieval systems
+- 🧠 Data Structures & Algorithms
+- 🚀 Open to SDE / Full-Stack opportunities
 
 ---
 
-# 🚀 Tech Stack
+## Tech Stack
 
 ### Languages
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=cpp,c,python,javascript"/>
-</p>
+`TypeScript` `JavaScript` `Python` `C++` `SQL`
 
 ### Frontend
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=react,nextjs,redux,html,css,tailwind"/>
-</p>
+`React` `Next.js` `Redux` `Tailwind CSS`
 
-### Backend & Database
+### Backend
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase"/>
-</p>
+`Node.js` `Express` `NestJS` `FastAPI` `REST APIs` `JWT`
 
-### Tools & Platforms
+### Databases
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,vercel,netlify"/>
-</p>
+`MongoDB` `PostgreSQL` `SQLite`
 
----
+### AI / ML
 
-# 🤖 AI / ML Expertise
+`OpenAI APIs` `Retrieval` `Scikit-learn` `Pandas`
 
-| Domain | Level | Technologies |
-|---------|--------|--------------|
-| Generative AI | Intermediate | OpenAI APIs |
-| AI Agents | Intermediate | LangChain, LangGraph |
-| Machine Learning | Intermediate | Scikit-learn, Pandas |
-| Computer Vision | Intermediate | OpenCV, YOLO |
-| Automation | Advanced | Selenium, Python |
+### Engineering & Tools
+
+`Git` `GitHub` `Postman` `Vercel` `Render`
 
 ---
 
-# 💻 Featured Projects
+## Featured Projects
 
-<details>
-<summary><b>🚀 SkillSphere – AI Powered Hyperlocal Freelance Marketplace</b></summary>
+### ⚡ Airth Job Queue
 
-### Tech Stack
-`React` `Node.js` `Express` `MongoDB` `Socket.IO`
-`Redux Toolkit` `JWT` `Razorpay` `Cloudinary`
+**NestJS · TypeScript · React · TypeORM · SQLite**
 
-### Features
-- Role Based Dashboards
-- Project Marketplace
-- Real Time Chat
-- Secure Authentication
-- Payment Integration
-- Responsive UI
+A full-stack job management system focused on backend architecture, REST APIs, database-backed job processing, and safe job-status transitions.
 
-</details>
+**Focus:** Backend Engineering · APIs · Database · Concurrency
+
+[View Repository →](https://github.com/tanisha2601/airth-job-queue)
 
 ---
 
-<details>
-<summary><b>🤖 Jarvis AI Assistant</b></summary>
+### 🤖 Hiver AI Support Agent
 
-### Tech Stack
-`Python` `OpenAI API` `SpeechRecognition`
-`Selenium` `Automation`
+**Python · FastAPI · NLP · Retrieval · React**
 
-### Features
-- Voice Commands
-- Web Search
-- Application Automation
-- Reminder System
-- AI Conversations
+An AI-powered customer-support system combining intent classification, hybrid retrieval, evaluation workflows, and an analytics dashboard.
 
-</details>
+**Focus:** AI Engineering · Backend · Retrieval · Evaluation
+
+[View Repository →](https://github.com/tanisha2601/hiver-ai-support-agent)
 
 ---
 
-<details>
-<summary><b>👁 Smart Vision Assistant</b></summary>
+### 🧠 Borrower Copilot
 
-### Tech Stack
-`Python` `OpenCV`
-`YOLO` `Computer Vision`
+**TypeScript · React · Rule Engine**
 
-### Features
-- Real Time Object Detection
-- Voice Feedback
-- Accessibility Focused Solution
+An adaptive borrower questionnaire and decision-support system built around strongly typed domain models, conditional flows, financial rules, income normalization, and validation.
 
-</details>
+**Focus:** Software Architecture · Business Logic · TypeScript
+
+[View Repository →](https://github.com/tanisha2601/borrower-copilot)
 
 ---
 
-<details>
-<summary><b>📊 GrowEasy AI CSV Importer</b></summary>
+### 🌐 SkillSphere
 
-### Tech Stack
-`React`
-`Tailwind`
-`Node.js`
+**React · Node.js · Express · MongoDB · Socket.IO**
 
-### Features
-- CSV Import System
-- Analytics Dashboard
-- Data Preview
-- Premium UI
+A full-stack freelance marketplace with authentication, role-based workflows, real-time communication, payments, and media management.
 
-</details>
+**Focus:** Full-Stack Development · APIs · Real-Time Systems
+
+[View Repository →](https://github.com/tanisha2601/skillsphere)
 
 ---
 
-# 💼 Experience
+## Experience
 
-## Full Stack Developer Intern | Nayoda
-📅 Jun 2026 – Present
+### Full Stack Developer Intern — Nayoda
 
-- Developed scalable MERN applications.
-- Built secure REST APIs.
-- Implemented JWT Authentication.
-- Collaborated using Git & GitHub.
+`Jun 2026 – Jul 2026`
 
-**Skills**
-`React`
-`Node.js`
-`MongoDB`
-`Express`
-`JWT`
+Built and integrated full-stack features using **React, Node.js, Express, MongoDB, REST APIs, and authentication**.
 
 ---
 
-## Web Developer Intern | inAmigos
-📅 May 2026 – Jun 2026
+### Web Developer Intern — InAmigos Foundation
 
-- Developed responsive web interfaces.
-- Integrated APIs.
-- Optimized performance.
+`May 2026 – Jun 2026`
 
-**Skills**
-`HTML`
-`CSS`
-`JavaScript`
-`REST APIs`
+Developed responsive web interfaces, integrated APIs, and worked on frontend performance and usability.
 
 ---
 
-# 🏆 Certifications
+## Engineering Focus
 
-<p align="center">
+I am currently strengthening my skills in:
 
-<img src="https://img.shields.io/badge/AWS_Educate-Machine_Learning_Foundations-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Internshala-Programming_with_Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Deloitte-Technology_Job_Simulation-0A66C2?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/NPTEL-Certified-8B5CF6?style=for-the-badge"/>
-
-</p>
-
-| Provider | Certification |
-|-----------|---------------|
-| AWS | AWS Educate Machine Learning Foundations |
-| Internshala | Programming with Python (Top Performer - 100%) |
-| Deloitte | Technology Job Simulation |
-| NPTEL | Certificate 1 |
-| NPTEL | Certificate 2 |
+`DSA` · `Backend Engineering` · `REST APIs` · `Database Design` · `System Design` · `AI Engineering`
 
 ---
 
-# 📊 Developer Stats
+## Currently Learning
 
-<p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tanisha2601&theme=tokyonight"/>
-</p>
-
-
-
-
-
-# 📊 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=tanisha2601&bg_color=0d1117&color=a855f7&line=8b5cf6&point=ffffff&hide_border=true"/>
-
-</p>
+- Data Structures & Algorithms
+- Backend Engineering
+- System Design
+- AI Engineering
+- Scalable Application Architecture
 
 ---
 
-# 🎯 Current Focus
 
-```yaml
-Learning:
-  - Data Structures & Algorithms
-  - Advanced MERN Development
-  - Generative AI
 
-Building:
-  - SkillSphere
-  - AI Based Applications
-  - Production Ready Web Apps
+## Let's Connect
 
-Exploring:
-  - LangChain
-  - LangGraph
-  - MCP Servers
+<div align="center">
 
-Open To:
-  - Software Development Internships
-  - Full Stack Opportunities
-  - Freelance Projects
-```
-
----
-
-# 💻 Developer Philosophy
-
-```cpp
-while(!success)
-{
-    code();
-    learn();
-    build();
-    repeat();
-}
-```
-
----
-
-# 🌐 Connect With Me
-
-<p align="center">
-
-<a href="mailto:tanisha20080810@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail"/>
+<a href="https://tanisha-portfolio-sand.vercel.app/">
+Portfolio
 </a>
-
+&nbsp; · &nbsp;
 <a href="https://www.linkedin.com/in/tanisha1008/">
-<img src="https://img.shields.io/badge/LinkedIn-Tanisha-0A66C2?style=for-the-badge&logo=linkedin"/>
+LinkedIn
+</a>
+&nbsp; · &nbsp;
+<a href="mailto:tanisha20080810@gmail.com">
+Email
 </a>
 
-<a href="https://github.com/tanisha2601">
-<img src="https://img.shields.io/badge/GitHub-Tanisha2601-181717?style=for-the-badge&logo=github"/>
-</a>
+<br><br>
 
-</p>
+<img src="https://komarev.com/ghpvc/?username=tanisha2601&label=Profile%20Views&color=2563EB&style=flat-square"/>
+
+</div>
 
 ---
 
 <div align="center">
 
-### ✨ Building technology that creates meaningful impact.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:6D28D9,50:7C3AED,100:4F46E5"/>
+### Building useful software, one project at a time.
 
 </div>
